@@ -122,3 +122,4 @@ function arcTween(b) {
 
 ```
 
+# I.bardavelid3e ©928 by BARdos ScljARocsიმ & ©1932 ComPoSARC
