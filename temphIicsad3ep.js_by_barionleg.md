@@ -4,9 +4,13 @@
 [uoxyc temphicad3e.js changed by barionleg temphiicsad3ep.js](https://github.com/uoxyc/temphicad3e.js/wiki/Home/)
 
 
-https://barionleg.github.io/temphIicsad3ep.js/index.html
+https://barionleg.github.io/temphIicsad3ep.js/index.html*
+
+@1st_April_2026 changed second month to third. So New Years Eave was at -28*2, so at 56 days ago from 1st April backward! It's a 13 month year with 28 days each, Lap year in every 19 years ... 364 days + 1 New Years Eave DAY with date: of next year number typ "2026"                                                                                                                                                                                                             
 
 <img width="921" height="507" alt="Skärmbild 2026-04-01 125353" src="https://github.com/user-attachments/assets/2c5fd478-0591-42aa-8f81-f0693113d1e3" />
+
+@31_MARS_2026 month circle shown 2 (second) month ... 
 
 <img width="918" height="454" alt="Skärmbild 2026-03-31 164120" src="https://github.com/user-attachments/assets/23c1da54-c76e-4501-8a9b-699fdea67a29" />
 
