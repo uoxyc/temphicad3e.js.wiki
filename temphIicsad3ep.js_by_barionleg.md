@@ -6,6 +6,9 @@
 
 https://barionleg.github.io/temphIicsad3ep.js/index.html*
 
+<img width="828" height="365" alt="image" src="https://github.com/user-attachments/assets/4c902d14-b5d6-4c7b-917c-feb489453bcb" />
+
+
 @1st_April_2026 changed second month to third. So New Years Eave was at -28*2, so at 56 days ago from 1st April backward! It's a 13 month year with 28 days each, Lap year in every 19 years ... 364 days + 1 New Years Eave DAY with date: of next year number typ "2026"                                                                                                                                                                                                             
 
 <img width="921" height="507" alt="Skärmbild 2026-04-01 125353" src="https://github.com/user-attachments/assets/2c5fd478-0591-42aa-8f81-f0693113d1e3" />
