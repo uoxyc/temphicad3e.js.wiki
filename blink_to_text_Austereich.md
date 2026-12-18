@@ -1,6 +1,6 @@
 [Welcome to the blink_to_text_Austereich wiki!](https://github.com/barionleg/blink_to_text_Austereich/wiki/Home/)
 
-Austereich = my remembaered motto = AUS_TER_E_ICH = From TERRA m'I 
+Austereich = my remembaered motto = AUS_TER_E_ICH = From TERRA m'I ( will say each who 'ankom' zum meines House at my grand_x_7_parants ... and it's (only one phrase) not anougth att all ... )
 
 friendly Idiots = my relatives, who bearing Id Ot, shortened from my Moder (mother) name Otaraschvili (Meri) ... Höh Deutch Phylologer.
 
