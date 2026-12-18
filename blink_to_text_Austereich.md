@@ -2,13 +2,95 @@
 
 Austereich = my remembaered motto = AUS_TER_E_ICH = From TERRA m'I 
 
-Idiots = my relatives, who bearing Id Ot, shortened from my Moder (mother) name Otaraschvili (Meri) ... Höh Deutch Phylologer.
+friendly Idiots = my relatives, who bearing Id Ot, shortened from my Moder (mother) name Otaraschvili (Meri) ... Höh Deutch Phylologer.
 
 <img width="180" height="179" alt="image" src="https://github.com/user-attachments/assets/d11ddf58-58ee-46ef-91e1-159835f5b5fc" />=- (bar)
 
 <img width="173" height="175" alt="image" src="https://github.com/user-attachments/assets/329d7801-ae01-486e-871b-8e8db7d26c95" />=. (period)
 
+to fix:
 
+<a href="/morse-code" class="">Morse Code</a>
+
+````
+long blink PredictingPage.vue:130
+PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+6PredictingPage.vue:134 short blink
+3PredictingPage.vue:130 long blink
+2PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+3PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+2PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+3PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+2PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+2PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+4PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+6PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+3PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+2PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+2PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+6PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+13PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+4PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+6PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+13PredictingPage.vue:134 short blink
+5PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+3PredictingPage.vue:130 long blink
+7PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+9PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+2PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+5PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+7PredictingPage.vue:134 short blink
+2PredictingPage.vue:130 long blink
+PredictingPage.vue:134 short blink
+PredictingPage.vue:130 long blink
+4PredictingPage.vue:134 short blink
+PredictingPage.vue:134 short blink
+````
 
 https://barionleg.github.io/blink_to_text_Austereich/www/index.html
 
